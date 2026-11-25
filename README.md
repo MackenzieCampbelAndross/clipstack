@@ -156,3 +156,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compilation warnings under strict mode -->
 <!-- commit-log: feat(ui): add tooltips to copy, pin, and favorite action buttons -->
 <!-- commit-log: test(integration): verify full import and export JSON serialization round-trip -->
+<!-- commit-log: docs(readme): add visual clipboard manager preview and usage guide -->
