@@ -143,3 +143,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(store): ensure pinned clips are preserved during auto-purge routines -->
 <!-- commit-log: refactor(types): ensure strict typing across ClipContentType and ClipCategory -->
 <!-- commit-log: perf(cards): memoize formatted preview text rendering across card lists -->
+<!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
