@@ -151,3 +151,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(store): promote duplicate clips to top with updated timestamp -->
 <!-- commit-log: perf(search): early return on empty query string to bypass iterations -->
 <!-- commit-log: style(modal): polish exclusion tag list styling and delete buttons -->
+<!-- commit-log: fix(cards): prevent text selection during quick copy button clicks -->
