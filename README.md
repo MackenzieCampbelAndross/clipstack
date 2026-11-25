@@ -145,3 +145,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(cards): memoize formatted preview text rendering across card lists -->
 <!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
 <!-- commit-log: style(snippets): polish snippet expansion preview badges and layout -->
+<!-- commit-log: feat(privacy): add private key boundary marker auto-redaction -->
