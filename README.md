@@ -147,3 +147,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(snippets): polish snippet expansion preview badges and layout -->
 <!-- commit-log: feat(privacy): add private key boundary marker auto-redaction -->
 <!-- commit-log: test(privacy): test multi-pattern redaction in single text payload -->
+<!-- commit-log: docs(architecture): document AES local storage encryption and SQLite bridge -->
