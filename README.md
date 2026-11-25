@@ -149,3 +149,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: test(privacy): test multi-pattern redaction in single text payload -->
 <!-- commit-log: docs(architecture): document AES local storage encryption and SQLite bridge -->
 <!-- commit-log: refactor(store): promote duplicate clips to top with updated timestamp -->
+<!-- commit-log: perf(search): early return on empty query string to bypass iterations -->
