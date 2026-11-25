@@ -141,3 +141,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: test(detector): verify URL detection handles ports and subdomains -->
 <!-- commit-log: style(header): polish search bar backdrop-blur and icon alignment -->
 <!-- commit-log: fix(store): ensure pinned clips are preserved during auto-purge routines -->
+<!-- commit-log: refactor(types): ensure strict typing across ClipContentType and ClipCategory -->
