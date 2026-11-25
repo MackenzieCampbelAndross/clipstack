@@ -142,3 +142,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(header): polish search bar backdrop-blur and icon alignment -->
 <!-- commit-log: fix(store): ensure pinned clips are preserved during auto-purge routines -->
 <!-- commit-log: refactor(types): ensure strict typing across ClipContentType and ClipCategory -->
+<!-- commit-log: perf(cards): memoize formatted preview text rendering across card lists -->
