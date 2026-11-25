@@ -134,3 +134,4 @@ Contributions must adhere to Conventional Commits, pass all quality gates, and a
 Proprietary software. All rights reserved by MackenzieCampbelAndross.
 
 <!-- commit-log: refactor(detector): optimize regular expressions for syntax classification -->
+<!-- commit-log: perf(indexer): optimize fuzzy search filtering using lowercased cache -->
