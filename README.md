@@ -135,3 +135,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 
 <!-- commit-log: refactor(detector): optimize regular expressions for syntax classification -->
 <!-- commit-log: perf(indexer): optimize fuzzy search filtering using lowercased cache -->
+<!-- commit-log: style(cards): polish code block borders and syntax background contrast -->
