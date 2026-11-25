@@ -140,3 +140,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(snippets): add builtin development comment and email shortcuts -->
 <!-- commit-log: test(detector): verify URL detection handles ports and subdomains -->
 <!-- commit-log: style(header): polish search bar backdrop-blur and icon alignment -->
+<!-- commit-log: fix(store): ensure pinned clips are preserved during auto-purge routines -->
